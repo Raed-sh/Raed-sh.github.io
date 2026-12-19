@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Resume of Raed Shafeek AbuJaib — Senior Software Engineer at Sager Drone in Amman, Jordan. 7+ years across full stack, AI and blockchain. Download the PDF."/>
+<meta name="author" content="Raed Shafeek"/>
+<meta name="theme-color" content="#F5EFE6" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#17110D" media="(prefers-color-scheme: dark)"/>
+<link rel="canonical" href="https://raed-sh.github.io/resume/"/>
+<title>Resume — Raed Shafeek AbuJaib | Senior Software Engineer</title>
+
+<link rel="icon" href="/favicon.ico" sizes="any"/>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+
+<meta property="og:type" content="profile"/>
+<meta property="og:url" content="https://raed-sh.github.io/resume/"/>
+<meta property="og:site_name" content="Raed Shafeek"/>
+<meta property="og:title" content="Resume — Raed Shafeek AbuJaib"/>
+<meta property="og:description" content="Senior Software Engineer at Sager Drone. 7+ years building secure, scalable platforms across full stack, AI and blockchain."/>
+<meta property="og:image" content="https://raed-sh.github.io/assets/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Resume — Raed Shafeek AbuJaib"/>
+<meta name="twitter:description" content="Senior Software Engineer at Sager Drone. 7+ years building secure, scalable platforms across full stack, AI and blockchain."/>
+<meta name="twitter:image" content="https://raed-sh.github.io/assets/og-image.png"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,700;9..144,900&family=Figtree:wght@300;400;500;600&family=Fira+Code:wght@300;400&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --sand:#F5EFE6;--sand2:#EDE4D8;--sand3:#E0D4C3;
+  --ochre:#C17F3B;--ochre2:#D9954A;--ochre-light:#FAF0E2;
+  --ochre-text:#8F5A26;--ochre-deep:#9C5F22;--ochre-display:#9C5F22;
+  --ink:#3D2B1F;--on-ink:#F5EFE6;--nav-bg:rgba(245,239,230,0.94);
+  --brown:#3D2B1F;--brown2:#5C3D2A;--brown3:#7A5238;
+  --terracotta:#A84D2F;
+  --border:#D4C5B0;--card:#FBF7F1;
+  --font-serif:'Fraunces',serif;
+  --font-sans:'Figtree',sans-serif;
+  --font-mono:'Fira Code',monospace;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--sand);color:var(--brown);font-family:var(--font-sans);font-size:16px;line-height:1.6;overflow-x:hidden;}
+a{color:inherit;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.25rem 4rem;background:var(--nav-bg);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
+.nav-logo{font-family:var(--font-serif);font-weight:900;font-size:1.3rem;color:var(--brown);letter-spacing:-0.02em;font-style:italic;text-decoration:none;}
+.nav-logo em{color:var(--ochre-display);font-style:normal;}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links a{font-family:var(--font-mono);font-size:0.7rem;color:var(--brown3);text-decoration:none;letter-spacing:0.05em;transition:color 0.2s;}
+.nav-links a:hover,.nav-links a[aria-current]{color:var(--ochre-text);}
+.nav-cta{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.06em;color:var(--on-ink);background:var(--ink);padding:0.5rem 1.2rem;border-radius:100px;text-decoration:none;transition:background 0.2s;}
+.nav-cta:hover{background:var(--ochre-deep);}
+
+/* BUTTONS */
+.btn-warm{font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.05em;background:var(--ochre-deep);color:var(--on-ink);border:none;padding:0.9rem 1.9rem;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;transition:background 0.2s,transform 0.15s;cursor:pointer;}
+.btn-warm:hover{background:var(--terracotta);transform:translateY(-1px);}
+.btn-ghost{font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.05em;background:transparent;color:var(--brown2);border:1.5px solid var(--border);padding:0.9rem 1.9rem;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;transition:border-color 0.2s,color 0.2s;}
+.btn-ghost:hover{border-color:var(--ochre-text);color:var(--ochre-text);}
+
+/* PAGE */
+.wrap{max-width:860px;margin:0 auto;padding:8rem 1.5rem 5rem;}
+.eyebrow{font-family:var(--font-mono);font-size:0.72rem;letter-spacing:0.08em;color:var(--ochre-text);text-transform:lowercase;margin-bottom:1rem;}
+h1{font-family:var(--font-serif);font-weight:900;font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.05;letter-spacing:-0.03em;}
+.role{font-family:var(--font-serif);font-weight:300;font-size:1.35rem;color:var(--brown2);margin-top:0.4rem;}
+.contact-line{display:flex;flex-wrap:wrap;gap:0.4rem 1.4rem;margin-top:1.4rem;font-family:var(--font-mono);font-size:0.75rem;color:var(--brown3);}
+.contact-line a{text-decoration:none;border-bottom:1px solid var(--border);}
+.contact-line a:hover{color:var(--ochre-text);border-color:var(--ochre-text);}
+.actions{display:flex;flex-wrap:wrap;gap:0.8rem;margin-top:2rem;}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:2.5rem;margin-top:3rem;}
+section+section{margin-top:2.5rem;}
+h2{font-family:var(--font-mono);font-weight:400;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--ochre-text);padding-bottom:0.6rem;border-bottom:1px solid var(--border);margin-bottom:1.2rem;}
+p{color:var(--brown2);}
+ul{padding-left:1.1rem;}
+li{color:var(--brown2);margin:0.25rem 0;}
+li::marker{color:var(--ochre);}
+.skills li strong{color:var(--brown);font-weight:600;}
+
+.job{display:grid;grid-template-columns:130px 1fr;gap:0.3rem 1.5rem;}
+.job+.job{margin-top:1.6rem;}
+.when{font-family:var(--font-mono);font-size:0.72rem;color:var(--brown3);padding-top:0.3rem;}
+.job h3{font-family:var(--font-serif);font-weight:700;font-size:1.15rem;line-height:1.3;color:var(--brown);}
+.where{font-size:0.92rem;color:var(--brown3);margin-bottom:0.35rem;}
+
+/* FOOTER */
+footer{background:var(--ink);padding:1.75rem 4rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.f-copy,.f-links a{font-family:var(--font-mono);font-size:0.68rem;color:rgba(245,239,230,0.65);letter-spacing:0.04em;text-decoration:none;}
+.f-links{display:flex;gap:2rem;}
+.f-links a:hover{color:var(--ochre2);}
+
+/* ACCESSIBILITY */
+.skip-link{position:absolute;left:1rem;top:-3rem;z-index:200;background:var(--ink);color:var(--on-ink);padding:0.6rem 1rem;border-radius:8px;font-family:var(--font-mono);font-size:0.75rem;text-decoration:none;transition:top 0.2s;}
+.skip-link:focus{top:1rem;}
+:focus-visible{outline:2px solid var(--ochre-display);outline-offset:3px;border-radius:6px;}
+footer :focus-visible{outline-color:var(--ochre2);}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}*,*::before,*::after{transition:none!important;}}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  nav{padding:1rem 1.5rem;}
+  .nav-links{gap:1rem;}
+  footer{flex-direction:column;padding:1.5rem;text-align:center;}
+  .f-links{flex-wrap:wrap;justify-content:center;gap:1rem 1.5rem;}
+}
+@media(max-width:560px){
+  .nav-cta{display:none;}
+  .wrap{padding-top:6.5rem;}
+  .card{padding:1.5rem;border-radius:16px;}
+  .job{grid-template-columns:1fr;}
+  .when{padding-top:0;}
+}
+
+/* DARK MODE */
+@media(prefers-color-scheme:dark){
+  :root{
+    --sand:#17110D;--sand2:#211812;--sand3:#4A3829;
+    --brown:#F2E8DA;--brown2:#DCCBB7;--brown3:#B59A80;
+    --ochre-light:#2E2116;--ochre-text:#E2A660;--ochre-display:#D9954A;
+    --border:#3D2E24;--card:#1E1611;
+    --ink:#2A1F18;--on-ink:#F5EFE6;--nav-bg:rgba(23,17,13,0.9);
+    color-scheme:dark;
+  }
+}
+
+/* PRINT — prints as a clean one-column resume */
+@media print{
+  nav,footer,.actions,.skip-link,.eyebrow{display:none!important;}
+  body{background:#fff;color:#000;font-size:11pt;}
+  .wrap{padding:0;max-width:none;}
+  .card{border:none;padding:0;margin-top:1.5rem;background:none;}
+  h2{color:#000;}
+  p,li,.where,.when,.role,.contact-line{color:#222;}
+  .job{break-inside:avoid;}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav aria-label="Main">
+  <a href="/" class="nav-logo"><em>R</em>aed.</a>
+  <ul class="nav-links">
+    <li><a href="/#skills">skills</a></li>
+    <li><a href="/#projects">projects</a></li>
+    <li><a href="/resume/" aria-current="page">resume</a></li>
+  </ul>
+  <a href="/#contact" class="nav-cta">hire me →</a>
+</nav>
+
+<main id="main" class="wrap">
+  <header>
+    <div class="eyebrow">// resume</div>
+    <h1>Raed Shafeek AbuJaib</h1>
+    <div class="role">Senior Software Engineer</div>
+    <div class="contact-line">
+      <span>Amman, Jordan</span>
+      <a href="mailto:raedsh.work@gmail.com">raedsh.work@gmail.com</a>
+      <a href="https://www.linkedin.com/in/raed-shafeek/" target="_blank" rel="noopener">linkedin</a>
+      <a href="https://github.com/Raed-sh" target="_blank" rel="noopener">github</a>
+    </div>
+    <div class="actions">
+      <a class="btn-warm" href="/resume/Raed-Shafeek-AbuJaib-Resume.pdf" download>download pdf ↓</a>
+      <a class="btn-ghost" href="/resume/Raed-Shafeek-AbuJaib-Resume.pdf" target="_blank" rel="noopener">open pdf ↗</a>
+    </div>
+  </header>
+
+  <div class="card">
+    <section aria-labelledby="summary">
+      <h2 id="summary">Professional Summary</h2>
+      <p>Senior Software Engineer with <span class="yrs">7</span>+ years building secure, scalable platforms across full stack, AI and blockchain.</p>
+      <ul style="margin-top:0.6rem">
+        <li>Led end-to-end development of cybersecurity compliance systems.</li>
+        <li>Designed blockchain systems using Hyperledger Fabric.</li>
+        <li>Delivered AI-driven automation and apps.</li>
+        <li>Launched or helped launch 30+ products and startups.</li>
+        <li>Strong technical lead from architecture to production.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="skills" class="skills">
+      <h2 id="skills">Technical Profile</h2>
+      <ul>
+        <li><strong>Frontend:</strong> React.js, Next.js, React Native, ShadcnUI, Tailwind, CSS</li>
+        <li><strong>Backend:</strong> Node.js, NestJS, Express.js, Django, FastAPI</li>
+        <li><strong>Languages:</strong> TypeScript, JavaScript, Python, Go, Bash</li>
+        <li><strong>DevOps &amp; Cloud:</strong> Docker, GitHub, AWS, GCP, Azure, DigitalOcean, Kamal</li>
+        <li><strong>Web3 &amp; Blockchain:</strong> Hyperledger Fabric (Certified), Chaincode development, Solidity</li>
+        <li><strong>AI:</strong> LLM apps &amp; integration, AI agents &amp; automation, AI architecture consulting</li>
+        <li><strong>Other:</strong> Cybersecurity automation, Compliance platforms</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="work">
+      <h2 id="work">Work History</h2>
+
+      <div class="job">
+        <div class="when">2026-11 — now</div>
+        <div>
+          <h3>Senior Software Engineer</h3>
+          <div class="where">Sager Drone, Amman, Jordan</div>
+          <ul>
+            <li>Focus on the geospatial (GEO) side of the drone platform and its AI work, while contributing across other areas of the product.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">2023-11 — 2026-10</div>
+        <div>
+          <h3>Founding Engineer – Full Stack</h3>
+          <div class="where">Vamu, Amman, Jordan</div>
+          <ul>
+            <li>Founding engineer from the first line of code, owning architecture, planning, frontend, backend and DevOps for 3 years.</li>
+            <li>Led the cybersecurity compliance automation platform (SAMA, ISO 27001) from concept to production, including enterprise integrations, CI/CD and testing pipelines, and AI-assisted features.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">2024 — now</div>
+        <div>
+          <h3>Freelance AI &amp; Software Consultant</h3>
+          <div class="where">Self-employed, Amman, Jordan</div>
+          <ul>
+            <li>Build LLM-powered apps, AI agents and automation workflows for businesses.</li>
+            <li>Technical service provider for Orange Corners Jordan (iPark) and Endeavor Jordan, advising startups on AI product architecture.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">2022-11 — 2023-11</div>
+        <div>
+          <h3>Blockchain Developer</h3>
+          <div class="where">Decapolis, Amman</div>
+          <ul>
+            <li>Developed Hyperledger Fabric chaincode and blockchain apps with multi-currency support, AML monitoring and governance features.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">2022-04 — 2023-07</div>
+        <div>
+          <h3>Full Stack Developer</h3>
+          <div class="where">Aether Games Inc., Sheridan, Wyoming</div>
+          <ul>
+            <li>Built Web3 frontends, smart contract integrations and backend APIs for a blockchain gaming platform.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">2021-01 — 2022-10</div>
+        <div>
+          <h3>Backend Developer</h3>
+          <div class="where">Freelance, Remote</div>
+          <ul>
+            <li>Built secure, authenticated APIs and deployed production systems with CI/CD.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">2019-04 — 2021-01</div>
+        <div>
+          <h3>Front End Developer</h3>
+          <div class="where">Freelance, Remote</div>
+          <ul>
+            <li>Built responsive web apps and websites with a focus on UI/UX and performance.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="edu">
+      <h2 id="edu">Education</h2>
+      <div class="job">
+        <div class="when">2018-02 — 2022-08</div>
+        <div>
+          <h3>B.Sc. Renewable Energy Engineering</h3>
+          <div class="where">Middle East University, Amman · GPA 3.88</div>
+          <ul>
+            <li>Member of Association of Energy Engineers – MEU</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="certs">
+      <h2 id="certs">Certifications</h2>
+      <ul>
+        <li>Certified Hyperledger Expert</li>
+        <li>Certified Hyperledger Developer</li>
+        <li>Certified Blockchain &amp; Supply Chain Professional™</li>
+        <li>AI Engineer Course (Udemy)</li>
+        <li><a href="https://academy.claude.com/verify/8872b11d79ecfed3a3261be2350282dc" target="_blank" rel="noopener">AI Fluency: Framework and Foundations</a> (Claude Academy, Anthropic, 2026)</li>
+        <li>ISO/IEC 27001:2022 Lead Implementer (training course)</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="langs">
+      <h2 id="langs">Languages</h2>
+      <p>Arabic (native) · English (excellent reading and writing)</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <span class="f-copy">© 2026 Raed Shafeek · Raed Codes — Amman, Jordan</span>
+  <div class="f-links">
+    <a href="/">home</a>
+    <a href="/#projects">projects</a>
+    <a href="/resume/Raed-Shafeek-AbuJaib-Resume.pdf" download>pdf</a>
+    <a href="/#contact">contact</a>
+  </div>
+</footer>
+
+<script>
+/* Years since Raed started coding (2019) — updates automatically each year */
+(function(){try{var y=new Date().getFullYear()-2019;if(y>0){document.querySelectorAll('.yrs').forEach(function(e){e.textContent=y;});}}catch(e){}})();
+</script>
+</body>
+</html>
