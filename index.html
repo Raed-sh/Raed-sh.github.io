@@ -9,6 +9,9 @@
 <meta name="theme-color" content="#F5EFE6" media="(prefers-color-scheme: light)"/>
 <meta name="theme-color" content="#17110D" media="(prefers-color-scheme: dark)"/>
 <link rel="canonical" href="https://raed-sh.github.io/"/>
+<link rel="alternate" hreflang="en" href="https://raed-sh.github.io/"/>
+<link rel="alternate" hreflang="ar" href="https://raed-sh.github.io/ar/"/>
+<link rel="alternate" hreflang="x-default" href="https://raed-sh.github.io/"/>
 <link rel="me" href="https://www.linkedin.com/in/raed-shafeek/"/>
 <link rel="me" href="https://www.instagram.com/raedcodes"/>
 <link rel="me" href="https://github.com/Raed-sh"/>
@@ -46,6 +49,16 @@
   "description": "Senior Software Engineer at Sager Drone and freelance AI engineer in Amman, Jordan. Builds LLM apps, AI agents, full-stack platforms and Hyperledger Fabric networks. Founder of CarTech. Shares engineering tips in Arabic as Raed Codes.",
   "email": "mailto:raedsh.work@gmail.com",
   "address": { "@type": "PostalAddress", "addressLocality": "Amman", "addressCountry": "JO" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Middle East University", "address": { "@type": "PostalAddress", "addressLocality": "Amman", "addressCountry": "JO" } },
+  "hasCredential": [
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.Sc. Renewable Energy Engineering", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Middle East University" } },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Certified Hyperledger Expert", "recognizedBy": { "@type": "Organization", "name": "Blockchain Council" } },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Certified Hyperledger Developer", "recognizedBy": { "@type": "Organization", "name": "Blockchain Council" } },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "Certified Blockchain & Supply Chain Professional", "recognizedBy": { "@type": "Organization", "name": "Blockchain Council" } },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "AI Fluency: Framework and Foundations", "url": "https://academy.claude.com/verify/8872b11d79ecfed3a3261be2350282dc", "recognizedBy": { "@type": "Organization", "name": "Anthropic (Claude Academy)" } }
+  ],
+  "knowsLanguage": ["ar", "en"],
+  "subjectOf": { "@type": "CreativeWork", "name": "Resume of Raed Shafeek AbuJaib", "url": "https://raed-sh.github.io/resume/", "encodingFormat": "text/html" },
   "knowsAbout": ["Full Stack Development", "AI Agents", "Large Language Models", "Hyperledger Fabric", "Blockchain", "NestJS", "Next.js", "FastAPI", "ISO 27001", "GRC"],
   "sameAs": ["https://www.linkedin.com/in/raed-shafeek/", "https://www.instagram.com/raedcodes", "https://github.com/Raed-sh"]
 }
@@ -249,6 +262,7 @@ footer{background:var(--ink);border-top:1px solid rgba(245,239,230,0.08);padding
 }
 @media(max-width:560px){
   .nav-cta{display:none;}
+  .nav-links li:nth-child(2){display:none;}
   .nav-links{gap:0.9rem;}
   .skills-wrap{grid-template-columns:1fr;}
   .stat-row{grid-template-columns:1fr 1fr;}
@@ -296,6 +310,7 @@ section[id],div[id]{scroll-margin-top:5rem;}
     <li><a href="#services">services</a></li>
     <li><a href="#projects">projects</a></li>
     <li><a href="/resume/">resume</a></li>
+    <li><a href="/ar/" lang="ar" hreflang="ar">عربي</a></li>
     <li>
       <a href="https://github.com/Raed-sh" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -321,6 +336,7 @@ section[id],div[id]{scroll-margin-top:5rem;}
     <p class="hero-desc">Senior engineer with <strong><span class="yrs">7</span>+ years</strong> (coding since 2019) building secure, scalable platforms — cybersecurity compliance systems, <strong>Hyperledger Fabric</strong> networks, <strong>AI agents &amp; LLM apps</strong>, and full digital products. Now a senior engineer at <strong>Sager Drone</strong>, freelancing on AI projects, and founder of <strong>CarTech</strong>. I ship systems that last.</p>
     <div class="hero-actions">
       <a href="#projects" class="btn-warm">view my work ↓</a>
+      <a href="/resume/" class="btn-ghost">my resume →</a>
       <a href="mailto:raedsh.work@gmail.com" class="btn-ghost">get in touch →</a>
     </div>
   </div>
@@ -354,6 +370,7 @@ section[id],div[id]{scroll-margin-top:5rem;}
         <ul class="cert-list">
           <li>ISO/IEC 27001:2022 Lead Implementer</li>
           <li>AI Engineer Course (Udemy)</li>
+          <li><a href="https://academy.claude.com/verify/8872b11d79ecfed3a3261be2350282dc" target="_blank" rel="noopener" style="color:inherit;">AI Fluency: Framework and Foundations (Claude Academy)</a></li>
         </ul>
       </div>
     </div>
@@ -372,7 +389,7 @@ section[id],div[id]{scroll-margin-top:5rem;}
     <p class="s-sub">A deep, production-tested stack spanning the full product lifecycle — from pixel to deployment pipeline.</p>
   </div>
   <div class="skills-wrap">
-    <div class="sk"><div class="sk-num">01</div><div class="sk-title">Frontend</div><div class="tags"><span class="t o">React.js</span><span class="t o">Next.js</span><span class="t">ReactNative</span><span class="t">TypeScript</span><span class="t">Tailwind</span><span class="t">ShadcnUI</span></div></div>
+    <div class="sk"><div class="sk-num">01</div><div class="sk-title">Frontend</div><div class="tags"><span class="t o">React.js</span><span class="t o">Next.js</span><span class="t">React Native</span><span class="t">TypeScript</span><span class="t">Tailwind</span><span class="t">ShadcnUI</span></div></div>
     <div class="sk"><div class="sk-num">02</div><div class="sk-title">Backend</div><div class="tags"><span class="t o">NestJS</span><span class="t o">FastAPI</span><span class="t">Node.js</span><span class="t">Express.js</span><span class="t">Django</span><span class="t">Python</span><span class="t">Go</span></div></div>
     <div class="sk"><div class="sk-num">03</div><div class="sk-title">Blockchain & Web3</div><div class="tags"><span class="t g">Hyperledger Fabric</span><span class="t">Chaincode</span><span class="t">Solidity</span><span class="t">AML Monitoring</span></div></div>
     <div class="sk"><div class="sk-num">04</div><div class="sk-title">AI & LLM</div><div class="tags"><span class="t n">Azure OpenAI</span><span class="t n">Claude API</span><span class="t">GPT</span><span class="t">RAG Pipelines</span><span class="t">AI Automation</span></div></div>
@@ -483,7 +500,7 @@ section[id],div[id]{scroll-margin-top:5rem;}
       <div class="p-top"><div class="p-icon o" aria-hidden="true">📱</div><span class="p-arrow" aria-hidden="true">↗</span></div>
       <h3 class="p-name">Startup Mobile App Overhaul</h3>
       <p class="p-desc">Full refactor and upgrade of a legacy mobile application — modernized tech stack, custom features, and restored production stability.</p>
-      <div class="p-tags"><span class="ptag">ReactNative</span><span class="ptag">Mobile</span><span class="ptag">Refactor</span><span class="ptag">Service Provider</span></div>
+      <div class="p-tags"><span class="ptag">React Native</span><span class="ptag">Mobile</span><span class="ptag">Refactor</span><span class="ptag">Service Provider</span></div>
     </a>
 
     <a href="https://www.orangecorners.com/country/jordan/" target="_blank" rel="noopener" class="pc">

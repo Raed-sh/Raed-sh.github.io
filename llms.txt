@@ -17,6 +17,7 @@
 
 ## Links
 - Portfolio: https://raed-sh.github.io/
+- Portfolio in Arabic (رائد شفيق): https://raed-sh.github.io/ar/
 - Resume: https://raed-sh.github.io/resume/ (PDF: https://raed-sh.github.io/resume/Raed-Shafeek-AbuJaib-Resume.pdf)
 - LinkedIn: https://www.linkedin.com/in/raed-shafeek/
 - Instagram (Raed Codes): https://www.instagram.com/raedcodes
