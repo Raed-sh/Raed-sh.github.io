@@ -7,6 +7,7 @@
 - Full stack: Next.js, React, TypeScript, NestJS, FastAPI, Python, PostgreSQL
 - Blockchain: Hyperledger Fabric (Certified Hyperledger Expert, Certified Hyperledger Developer, Certified Blockchain & Supply Chain Professional)
 - Security & compliance: GRC platforms for SAMA and ISO 27001 (ISO/IEC 27001:2022 Lead Implementer training)
+- AI Fluency: Framework and Foundations — Claude Academy (Anthropic), 2026
 
 ## Selected work
 - CarTech — B2C car inspection platform; founder & sole developer
@@ -16,6 +17,7 @@
 
 ## Links
 - Portfolio: https://raed-sh.github.io/
+- Resume: https://raed-sh.github.io/resume/ (PDF: https://raed-sh.github.io/resume/Raed-Shafeek-AbuJaib-Resume.pdf)
 - LinkedIn: https://www.linkedin.com/in/raed-shafeek/
 - Instagram (Raed Codes): https://www.instagram.com/raedcodes
 - GitHub: https://github.com/Raed-sh
